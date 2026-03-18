@@ -1,0 +1,28 @@
+.container{
+    border: 1px solid  ;
+    max-width: 1200px;
+    margin: 5px auto;
+    display: flex;
+    gap: 5px ;
+    flex-wrap: wrap;
+    
+}
+.box {
+    border: 1px solid blue;
+    width: 200px ;
+    height: 200px ;
+   
+    background-color: lightblue;
+}
+    .box-2 {
+     background-color: lightcoral;
+    width: 49% ;
+    }
+    .box-3 {
+     background-color: lightgreen;
+    width: 32%;
+    }
+    .box {
+      background-color: lightcyan ;
+    width: 98% ;
+    }
